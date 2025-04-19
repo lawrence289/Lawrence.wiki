@@ -1,0 +1,2 @@
+Top 5 Bàn Phím Cơ “Ngon” Nhất Giá Entry – Lựa Chọn Hoàn Hảo Cho Người Mới Bắt Đầu
+Bạn đang muốn “bước chân” vào thế giới bàn phím cơ nhưng lại e ngại về giá cả? Đừng lo lắng! Bài viết này sẽ giới thiệu t[op 5 bàn phím cơ](https://shopee.vn/catfishkeyboard?entryPoint=ShopBySearch&searchKeyword=catfish%20keyboard) “ngon” nhất trong phân khúc giá entry, phù hợp cho người mới bắt đầu.
